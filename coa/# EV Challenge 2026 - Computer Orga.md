@@ -1,4 +1,4 @@
-# EV Challenge 2026 - Computer Organization and Architecture
+# ChargeGrid Hub - Computer Organization and Architecture
 
 ## Integrantes
 * Arthur Primo Brandão - RM:573572
